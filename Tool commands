@@ -1,0 +1,69 @@
+# fsociety
+
+Educational toolkit for beginners: port scan, website check, image metadata, username check, and password strength.
+
+## WARNING
+
+Use this tool on YOUR OWN devices and accounts ONLY.
+Never use it on anyone else without written permission. Scanning other people's devices or accounts without permission is illegal in most countries.
+This project is for learning only. The author takes no responsibility for misuse.
+
+## Install
+
+Copy each command and paste it in your terminal, one at a time.
+
+Termux (Android) only, first time:
+
+```
+pkg install python git
+```
+
+Download the tool:
+
+```
+git clone https://github.com/uhhxjjxxjdnjnc-lang/fsociety.git
+```
+
+Go into the folder:
+
+```
+cd fsociety
+```
+
+Image library (optional, only for the image tool):
+
+```
+pip install pillow
+```
+
+Run:
+
+```
+python3 fsociety.py
+```
+
+On Windows use `python fsociety.py`.
+
+No git? Press the green Code button, then Download ZIP.
+
+## Commands
+
+Type these inside the tool after it starts:
+
+- scan 127.0.0.1 : scan common ports on your own device
+- web yoursite.com : check HTTPS and security headers of your own site
+- image photo.jpg : read metadata from your own image
+- me yourusername : check where YOUR username appears on public sites
+- pass : test your password strength (stays on your device)
+- help : show all commands
+- exit : quit
+
+## Update
+
+```
+git pull
+```
+
+## License
+
+MIT. Provided "as is", without warranty of any kind.
